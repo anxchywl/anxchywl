@@ -83,23 +83,6 @@ Share a wishlist in Telegram and friends reserve or chip in on gifts, while the 
 
 <div align="center">
 
-**Loci**&nbsp;&nbsp;[loci.anxchywl.dev](https://loci.anxchywl.dev) | [@loci_app_bot](https://t.me/loci_app_bot) | [anxchywl/Loci](https://github.com/anxchywl/Loci)<br />
-Trilingual story map (20+ users)
-
-</div>
-
-Pin the places that shaped you and the stories behind them, on the web or in Telegram. Exact coordinates never leave the server; approximate pins use a deterministic HMAC offset that can't be averaged away, and map clusters are cached in Redis with stampede protection.
-
-<div align="center">
-
-<a href="https://nextjs.org"><img src="assets/nextjs.svg?v=4" width="69" height="41" alt="Next.js" /></a><a href="https://www.typescriptlang.org"><img src="assets/typescript.svg?v=4" width="69" height="41" alt="TypeScript" /></a><a href="https://tailwindcss.com"><img src="assets/tailwind.svg?v=4" width="69" height="41" alt="Tailwind CSS" /></a><a href="https://maplibre.org"><img src="assets/maplibre.svg?v=4" width="69" height="41" alt="MapLibre" /></a><a href="https://www.python.org"><img src="assets/python.svg?v=4" width="69" height="41" alt="Python" /></a><a href="https://fastapi.tiangolo.com"><img src="assets/fastapi.svg?v=4" width="69" height="41" alt="FastAPI" /></a><a href="https://www.sqlalchemy.org"><img src="assets/sqlalchemy.svg?v=4" width="69" height="41" alt="SQLAlchemy" /></a><a href="https://postgis.net"><img src="assets/postgis.svg?v=4" width="69" height="41" alt="PostGIS" /></a><a href="https://redis.io"><img src="assets/redis.svg?v=4" width="69" height="41" alt="Redis" /></a><a href="https://www.docker.com"><img src="assets/docker.svg?v=4" width="69" height="41" alt="Docker" /></a><a href="https://core.telegram.org"><img src="assets/tg.svg?v=4" width="69" height="41" alt="Telegram" /></a>
-
-</div>
-
-<img src="assets/divider.svg" width="100%" alt="" />
-
-<div align="center">
-
 **Mundana**&nbsp;&nbsp;[mundana.anxchywl.dev](https://mundana.anxchywl.dev) | [anxchywl/Mundana](https://github.com/anxchywl/Mundana)<br />
 Turns any song into fractals
 
